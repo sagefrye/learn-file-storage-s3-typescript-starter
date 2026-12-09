@@ -21,6 +21,7 @@ import spa from "./app/index.html";
 ensureAssetsDir(cfg);
 
 Bun.serve({
+  hostname: "127.0.0.1",
   port: Number(cfg.port),
   development: cfg.platform === "dev",
   routes: {
